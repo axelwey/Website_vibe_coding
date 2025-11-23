@@ -1,0 +1,157 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | Project T² – Vraag je tuinadvies of offerte aan</title>
+  <meta name="description" content="Neem contact op met Project T² voor tuinontwerp, tuinaanleg, tuinrenovatie en zwemvijvers in regio Bouwel en de Kempen. Vraag een vrijblijvend gesprek of offerte aan.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Project <span>T²</span>
+      </a>
+      <button class="nav-toggle" aria-label="Hoofdmenu openen of sluiten">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="diensten.html">Diensten</a></li>
+          <li><a href="projecten.html">Projecten</a></li>
+          <li><a href="over.html">Over Tim</a></li>
+          <li><a href="regio.html">Regio</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn-small nav-cta">Vrijblijvende offerte</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero contact-subhero">
+      <div class="container subhero-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1>Vertel ons over jouw tuinplan.</h1>
+          <p>
+            Geef hieronder kort je plannen en gegevens door. We nemen zo snel mogelijk contact met je op om een
+            kennismaking in te plannen.
+          </p>
+        </div>
+        <figure class="subhero-image">
+          <img src="images/502758722_3010407352454282_8724423831018787706_n.jpg" alt="Sfeervolle tuin als achtergrond voor contact met Project T²" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contactformulier</h2>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Naam *</label>
+                <input type="text" id="name" name="name" required placeholder="Voor- en familienaam">
+              </div>
+              <div class="form-field">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" required placeholder="naam@voorbeeld.be">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="phone">Telefoon *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="Bijv. +32 477 39 25 17">
+              </div>
+              <div class="form-field">
+                <label for="location">Adres / gemeente *</label>
+                <input type="text" id="location" name="location" required placeholder="Gemeente of straat + gemeente">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="project-type">Type project *</label>
+                <select id="project-type" name="project-type" required>
+                  <option value="">Maak een keuze</option>
+                  <option value="ontwerp-aanleg">Ontwerp + aanleg nieuwe tuin</option>
+                  <option value="renovatie">Renovatie bestaande tuin</option>
+                  <option value="zwemvijver">Vijver / zwemvijver</option>
+                  <option value="onderhoud">Tuinonderhoud</option>
+                  <option value="anders">Anders / nog niet zeker</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="budget">Indicatief budget</label>
+                <select id="budget" name="budget">
+                  <option value="">Nog niet bepaald</option>
+                  <option value="10-25">€10.000 – €25.000</option>
+                  <option value="25-50">€25.000 – €50.000</option>
+                  <option value="50+">€50.000 of meer</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">Beschrijf kort je plannen *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Vertel iets over je huidige tuin, je wensen en timing."></textarea>
+            </div>
+            <p class="form-note">Velden met * zijn verplicht.</p>
+            <button type="submit" class="btn">Verzenden</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-aside">
+          <h2>Contactgegevens</h2>
+          <p><strong>Project T² – Tim Weyers</strong></p>
+          <p>Veldweg 1<br>2288 Bouwel</p>
+          <p>GSM: <a href="tel:+32477392517">+32 477 39 25 17</a><br>
+             E-mail: <a href="mailto:projectt2@telenet.be">projectt2@telenet.be</a></p>
+          <p><strong>Regio:</strong> Bouwel, Grobbendonk en ruime Kempen</p>
+          <hr>
+          <p>
+            Stuur gerust enkele foto’s van je huidige tuin mee in een aparte mail. Dat helpt om tijdens de
+            kennismaking sneller tot de kern te komen.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <h3>Project T²</h3>
+        <p>Tuinarchitectuur · tuinaanleg · tuinonderhoud</p>
+      </div>
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p>GSM: <a href="tel:+32477392517">+32 477 39 25 17</a></p>
+        <p>E-mail: <a href="mailto:projectt2@telenet.be">projectt2@telenet.be</a></p>
+      </div>
+      <div class="footer-column">
+        <h3>Handige links</h3>
+        <ul class="footer-links">
+          <li><a href="diensten.html">Diensten</a></li>
+          <li><a href="projecten.html">Projecten</a></li>
+          <li><a href="over.html">Over Tim</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="js-year"></span> Project T² – Alle rechten voorbehouden.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
